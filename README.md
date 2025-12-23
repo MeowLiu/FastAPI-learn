@@ -28,7 +28,7 @@ FastAPI-learn/
 1. Ensure you have Python installed on your system
 2. Install the required dependencies:
    ```bash
-   pip install fastapi uvicorn
+   pip install fastapi uvicorn pydantic
    ```
 3. Run the application:
    ```bash
