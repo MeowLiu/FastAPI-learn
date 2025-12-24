@@ -25,12 +25,20 @@ FastAPI-learn/
 
 ## Setup and Installation
 
-1. Ensure you have Python installed on your system
+1. Ensure you have Python and uv installed on your system
 2. Install the required dependencies:
    ```bash
-   pip install fastapi uvicorn pydantic
+   uv add fastapi uvicorn pydantic
+   ```
+   Or, if dependencies are defined in pyproject.toml:
+   ```bash
+   uv sync
    ```
 3. Run the application:
+   ```bash
+   uv run python main.py
+   ```
+   Or using the module flag:
    ```bash
    uv run -m main
    ```
