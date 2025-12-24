@@ -32,7 +32,7 @@ FastAPI-learn/
    ```
 3. Run the application:
    ```bash
-   python main.py
+   uv run -m main
    ```
 4. The application will start at `http://127.0.0.1:8000`
 
